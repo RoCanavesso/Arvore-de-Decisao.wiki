@@ -1,4 +1,4 @@
-## "ComprasProduto.arff"
+## Dados "ComprasProduto.arff"
 
 **OBS:** No total, temos 69 dados registrados nesse ARFF.
 
